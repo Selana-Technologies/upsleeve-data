@@ -1,0 +1,3290 @@
+{
+ "version": "2026-11-29",
+ "valuationSource": "TPG monthly valuations, November 2026",
+ "currencies": {
+  "bilt": {
+   "name": "Bilt Points",
+   "short": "Bilt",
+   "cpp": 2.2
+  },
+  "chase_ur": {
+   "name": "Chase Ultimate Rewards",
+   "short": "Chase UR",
+   "cpp": 2.05
+  },
+  "amex_mr": {
+   "name": "Amex Membership Rewards",
+   "short": "Amex MR",
+   "cpp": 2.0
+  },
+  "capital_one": {
+   "name": "Capital One Miles",
+   "short": "Capital One",
+   "cpp": 1.85
+  },
+  "citi_ty": {
+   "name": "Citi ThankYou Points",
+   "short": "Citi TY",
+   "cpp": 1.95
+  },
+  "wells_fargo": {
+   "name": "Wells Fargo Rewards",
+   "short": "Wells Fargo",
+   "cpp": 1.8
+  },
+  "marriott": {
+   "name": "Marriott Bonvoy",
+   "short": "Marriott",
+   "cpp": 0.75
+  },
+  "hilton": {
+   "name": "Hilton Honors",
+   "short": "Hilton",
+   "cpp": 0.4
+  },
+  "hyatt": {
+   "name": "World of Hyatt",
+   "short": "Hyatt",
+   "cpp": 1.65
+  },
+  "ihg": {
+   "name": "IHG One Rewards",
+   "short": "IHG",
+   "cpp": 0.6
+  },
+  "wyndham": {
+   "name": "Wyndham Rewards",
+   "short": "Wyndham",
+   "cpp": 0.55
+  },
+  "choice": {
+   "name": "Choice Privileges",
+   "short": "Choice",
+   "cpp": 0.85
+  },
+  "united": {
+   "name": "United MileagePlus",
+   "short": "United",
+   "cpp": 1.2
+  },
+  "delta": {
+   "name": "Delta SkyMiles",
+   "short": "Delta",
+   "cpp": 1.2
+  },
+  "american": {
+   "name": "American AAdvantage",
+   "short": "AAdvantage",
+   "cpp": 1.45
+  },
+  "southwest": {
+   "name": "Southwest Rapid Rewards",
+   "short": "Southwest",
+   "cpp": 1.25
+  },
+  "alaska": {
+   "name": "Atmos Rewards",
+   "short": "Atmos",
+   "cpp": 1.6
+  },
+  "jetblue": {
+   "name": "JetBlue TrueBlue",
+   "short": "TrueBlue",
+   "cpp": 1.35
+  },
+  "aeroplan": {
+   "name": "Air Canada Aeroplan",
+   "short": "Aeroplan",
+   "cpp": 1.45
+  },
+  "avios": {
+   "name": "Avios",
+   "short": "Avios",
+   "cpp": 1.35
+  },
+  "cash": {
+   "name": "Cash back",
+   "short": "cash back",
+   "cpp": 1.0
+  }
+ },
+ "cards": [
+  {
+   "id": "sapphire_preferred",
+   "name": "Chase Sapphire Preferred",
+   "shortName": "Sapphire Preferred",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "chase_ur",
+   "annualFee": 95,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "portal_hotels": 5,
+    "portal_flights": 5,
+    "dining": 3,
+    "gas": 3,
+    "ev_charging": 3,
+    "streaming": 3,
+    "travel": 2
+   },
+   "benefits": [
+    "$100 Chase Travel hotel credit each year",
+    "Global Entry, TSA PreCheck or NEXUS credit up to $120 every 4 years",
+    "DashPass membership plus a DoorDash non-restaurant promo (activation required)",
+    "Trip cancellation, trip delay, baggage delay, lost luggage, auto rental collision, purchase protection, extended warranty",
+    "Points transfer to airline and hotel partners"
+   ],
+   "terms": [
+    "3x also applies to online grocery (not Target, Walmart or wholesale clubs) and select vacation home brands",
+    "5x on Lyft through Sept 30, 2027",
+    "The first $100 a year of Chase Travel hotel spend earns no points"
+   ],
+   "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "sapphire_reserve",
+   "name": "Chase Sapphire Reserve",
+   "shortName": "Sapphire Reserve",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "chase_ur",
+   "annualFee": 795,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "portal_hotels": 8,
+    "portal_flights": 8,
+    "flights_direct": 4,
+    "hotels_direct": 4,
+    "dining": 3
+   },
+   "benefits": [
+    "$300 travel credit each anniversary year",
+    "Up to $500 a year for prepaid stays with The Edit ($250 twice)",
+    "$300 dining credit ($150 each half year, OpenTable Exclusive Tables)",
+    "$300 StubHub credit ($150 each half year, through 2027, activation required)",
+    "$10 a month Lyft credit (through Sept 2027) and $10 a month Peloton credit (through 2027)",
+    "DoorDash promos and DashPass; Apple TV and Apple Music subscriptions (activate by June 22, 2027)",
+    "Global Entry, TSA PreCheck or NEXUS credit up to $120 every 4 years",
+    "Chase Sapphire Lounges and Priority Pass with two guests; select Air Canada lounges",
+    "IHG Platinum Elite status through 2027",
+    "Trip cancellation, trip delay, emergency medical, primary auto rental, lost luggage, purchase and return protection"
+   ],
+   "terms": [
+    "$195 for each authorized user",
+    "4x requires booking flights and hotels directly with the airline or hotel",
+    "$75,000 a year in spend unlocks extra status and credits",
+    "Purchases covered by the travel or Edit credits earn no points"
+   ],
+   "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "freedom_flex",
+   "name": "Chase Freedom Flex",
+   "shortName": "Freedom Flex",
+   "issuer": "Chase",
+   "network": "Mastercard",
+   "currency": "chase_ur",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 3,
+    "drugstore": 3,
+    "portal_hotels": 5,
+    "portal_flights": 5
+   },
+   "benefits": [
+    "6 months of DashPass and a quarterly DoorDash non-restaurant promo",
+    "Purchase protection, extended warranty, trip cancellation and interruption, auto rental coverage",
+    "Cell phone protection is not listed on the current page"
+   ],
+   "terms": [
+    "5% rotating categories need activation each quarter, on up to $1,500 of combined spend",
+    "Points are valued here as transferable Ultimate Rewards. Without a Sapphire or Ink Preferred card they are worth 1 cent each.",
+    "2% on Lyft through Sept 30, 2027"
+   ],
+   "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+   "verified": "2026-11-29",
+   "rotations": [
+    {
+     "quarter": "2026 Q4",
+     "start": "2026-10-01",
+     "end": "2026-12-31",
+     "activateBy": "2026-12-14",
+     "capPerQuarter": 1500,
+     "categories": {
+      "dining": 7,
+      "grocery": 5,
+      "whole_foods": 5
+     },
+     "note": "Q4 bonus through Dec 31. Must be activated by Dec 14. The $1,500 quarterly cap is not tracked."
+    },
+    {
+     "quarter": "2027 Q1",
+     "start": "2027-01-01",
+     "end": "2027-03-31",
+     "activateBy": "2027-03-14",
+     "capPerQuarter": 1500,
+     "categories": {
+      "grocery": 5,
+      "whole_foods": 5,
+      "streaming": 5
+     },
+     "note": "Q1 2027 bonus on grocery stores and streaming. Needs activation. The $1,500 quarterly cap is not tracked."
+    }
+   ]
+  },
+  {
+   "id": "freedom_unlimited",
+   "name": "Chase Freedom Unlimited",
+   "shortName": "Freedom Unlimited",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "chase_ur",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 1.5,
+   "bonus": {
+    "dining": 3,
+    "drugstore": 3,
+    "portal_hotels": 5,
+    "portal_flights": 5
+   },
+   "benefits": [
+    "6 months of DashPass and a quarterly DoorDash non-restaurant promo",
+    "Zero liability protection"
+   ],
+   "terms": [
+    "Points are valued here as transferable Ultimate Rewards. Without a Sapphire or Ink Preferred card they are worth 1 cent each.",
+    "2% on Lyft through Sept 30, 2027",
+    "Foreign transaction fee is not stated on the card page; 3% assumed"
+   ],
+   "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "freedom_rise",
+   "name": "Chase Freedom Rise",
+   "shortName": "Freedom Rise",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "chase_ur",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 1.5,
+   "bonus": {},
+   "benefits": [
+    "$25 credit for enrolling in automatic payments",
+    "6 months of DashPass"
+   ],
+   "terms": [
+    "Points are valued here as transferable Ultimate Rewards. Without a Sapphire or Ink Preferred card they are worth 1 cent each.",
+    "Foreign transaction fee is not stated on the card page; 3% assumed"
+   ],
+   "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "prime_visa",
+   "name": "Prime Visa",
+   "shortName": "Prime Visa",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "amazon": 5,
+    "whole_foods": 5,
+    "portal_hotels": 5,
+    "portal_flights": 5,
+    "dining": 2,
+    "gas": 2,
+    "transit_rideshare": 2
+   },
+   "benefits": [
+    "No annual card fee with an eligible Prime membership",
+    "Purchase protection, extended warranty, auto rental collision, baggage delay and lost luggage coverage"
+   ],
+   "terms": [
+    "5% at Amazon, Amazon Fresh and Whole Foods requires an eligible Prime membership",
+    "Not checked against the issuer page today (Amazon blocks automated access)"
+   ],
+   "sourceURL": "https://www.amazon.com/dp/BT00LN946S"
+  },
+  {
+   "id": "united_gateway",
+   "name": "United Gateway Card",
+   "shortName": "United Gateway",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "united",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "gas": 2,
+    "transit_rideshare": 2
+   },
+   "brands": {
+    "united": 2
+   },
+   "benefits": [
+    "25% back on United inflight purchases"
+   ],
+   "terms": [
+    "Not checked against the issuer page today",
+    "United changed how cardmembers earn flight miles in 2026; confirm the United rate"
+   ],
+   "sourceURL": "https://www.theexplorercard.com/rewards-cards/gateway-card"
+  },
+  {
+   "id": "united_explorer",
+   "name": "United Explorer Card",
+   "shortName": "United Explorer",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "united",
+   "annualFee": 150,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 2,
+    "hotels_direct": 2
+   },
+   "brands": {
+    "united": 3
+   },
+   "benefits": [
+    "Free first checked bag for you and one companion",
+    "Two United Club one-time passes each year",
+    "Priority boarding",
+    "$100 United travel credit after $10,000 in yearly spend",
+    "Up to $100 a year at United Hotels, $60 rideshare, $50 Avis or Budget, $120 Instacart, $100 JSX",
+    "Global Entry, TSA PreCheck or NEXUS credit up to $120 every 4 years",
+    "25% back on United inflight purchases"
+   ],
+   "terms": [
+    "$0 annual fee the first year",
+    "The card page lists up to 9x total on United flights, which includes MileagePlus member miles; this catalog counts the card's own 3x",
+    "Foreign transaction fee is not stated on the card page; none assumed"
+   ],
+   "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "united_quest",
+   "name": "United Quest Card",
+   "shortName": "United Quest",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "united",
+   "annualFee": 350,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 2,
+    "travel": 2,
+    "streaming": 2
+   },
+   "brands": {
+    "united": 3
+   },
+   "benefits": [
+    "Free first and second checked bags",
+    "$200 United travel credit each year",
+    "Award flight discounts",
+    "Priority boarding"
+   ],
+   "terms": [
+    "Not checked against the issuer page today",
+    "United changed how cardmembers earn flight miles in 2026; confirm the United rate"
+   ],
+   "sourceURL": "https://www.theexplorercard.com/rewards-cards/quest-card"
+  },
+  {
+   "id": "united_club",
+   "name": "United Club Card",
+   "shortName": "United Club",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "united",
+   "annualFee": 695,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 2,
+    "travel": 2
+   },
+   "brands": {
+    "united": 4
+   },
+   "benefits": [
+    "United Club membership",
+    "Free first and second checked bags",
+    "Premier Access check-in, security and boarding"
+   ],
+   "terms": [
+    "Not checked against the issuer page today",
+    "United changed how cardmembers earn flight miles in 2026; confirm the United rate"
+   ],
+   "sourceURL": "https://www.theexplorercard.com/rewards-cards/club-card"
+  },
+  {
+   "id": "southwest_plus",
+   "name": "Southwest Rapid Rewards Plus",
+   "shortName": "Southwest Plus",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "southwest",
+   "annualFee": 99,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "gas": 2,
+    "grocery": 2
+   },
+   "brands": {
+    "southwest": 2
+   },
+   "benefits": [
+    "3,000 anniversary points each year",
+    "First checked bag free for you and up to 8 passengers",
+    "10% flight discount code each year",
+    "$10 a month Instacart credit through 2027",
+    "25% back on inflight drinks and WiFi",
+    "Lost luggage, baggage delay, extended warranty, purchase protection"
+   ],
+   "terms": [
+    "2x at gas stations and grocery stores covers the first $5,000 each anniversary year"
+   ],
+   "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "southwest_premier",
+   "name": "Southwest Rapid Rewards Premier",
+   "shortName": "Southwest Premier",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "southwest",
+   "annualFee": 149,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "grocery": 2,
+    "dining": 2
+   },
+   "brands": {
+    "southwest": 3
+   },
+   "benefits": [
+    "6,000 anniversary points each year",
+    "First checked bag free for you and up to 8 passengers",
+    "15% flight discount code each year",
+    "Preferred seat selection 48 hours before departure",
+    "$10 a month Instacart credit",
+    "25% back on inflight drinks and WiFi",
+    "Lost luggage, baggage delay, extended warranty, purchase protection"
+   ],
+   "terms": [
+    "2x on grocery and restaurants covers the first $8,000 each anniversary year"
+   ],
+   "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "southwest_priority",
+   "name": "Southwest Rapid Rewards Priority",
+   "shortName": "Southwest Priority",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "southwest",
+   "annualFee": 229,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "gas": 2,
+    "dining": 2
+   },
+   "brands": {
+    "southwest": 4
+   },
+   "benefits": [
+    "7,500 anniversary points each year",
+    "First checked bag free for you and up to 8 passengers",
+    "Preferred seat at booking and extra legroom upgrades within 48 hours",
+    "2,500 tier points toward A-List per $5,000 spent",
+    "$10 a month Instacart credit",
+    "25% back on inflight drinks and WiFi",
+    "Lost luggage, baggage delay, extended warranty, purchase protection"
+   ],
+   "terms": [
+    "5x on Lyft through Dec 31, 2027"
+   ],
+   "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bonvoy_bold",
+   "name": "Marriott Bonvoy Bold",
+   "shortName": "Bonvoy Bold",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "marriott",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "marriott_hotels": 3,
+    "grocery": 2,
+    "transit_rideshare": 2,
+    "streaming": 2
+   },
+   "benefits": [
+    "Silver Elite status",
+    "5 Elite Night Credits each year",
+    "DashPass membership plus a DoorDash non-restaurant promo (activation required)",
+    "Baggage delay, lost luggage, trip delay, purchase protection"
+   ],
+   "terms": [
+    "2x also covers select food delivery and internet, cable and phone"
+   ],
+   "sourceURL": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bonvoy_boundless",
+   "name": "Marriott Bonvoy Boundless",
+   "shortName": "Bonvoy Boundless",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "marriott",
+   "annualFee": 95,
+   "fxFee": false,
+   "base": 2,
+   "bonus": {
+    "marriott_hotels": 6,
+    "grocery": 3,
+    "gas": 3,
+    "dining": 3
+   },
+   "benefits": [
+    "Free Night Award each year (up to 35,000 points)",
+    "Silver Elite status and 15 Elite Night Credits",
+    "Up to $100 a year in airline credits ($50 each half year after $250 of airline spend)",
+    "DashPass membership plus a DoorDash non-restaurant promo (activation required)",
+    "Baggage delay, lost luggage, trip delay, purchase protection"
+   ],
+   "terms": [
+    "3x covers the first $6,000 a year combined at grocery stores, gas stations and restaurants",
+    "Gold status after $35,000 in yearly spend"
+   ],
+   "sourceURL": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bonvoy_bountiful",
+   "name": "Marriott Bonvoy Bountiful",
+   "shortName": "Bonvoy Bountiful",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "marriott",
+   "annualFee": 250,
+   "fxFee": false,
+   "base": 2,
+   "bonus": {
+    "marriott_hotels": 6,
+    "grocery": 4,
+    "dining": 4
+   },
+   "benefits": [
+    "Gold Elite status and 15 Elite Night Credits",
+    "Free Night Award (up to 50,000 points) after $15,000 in yearly spend",
+    "1,000 bonus points per eligible stay",
+    "Baggage delay, lost luggage, trip delay, purchase protection"
+   ],
+   "terms": [
+    "4x covers the first $15,000 a year combined at grocery stores and restaurants"
+   ],
+   "sourceURL": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ihg_premier",
+   "name": "IHG One Rewards Premier",
+   "shortName": "IHG Premier",
+   "issuer": "Chase",
+   "network": "Mastercard",
+   "currency": "ihg",
+   "annualFee": 150,
+   "fxFee": false,
+   "base": 3,
+   "bonus": {
+    "flights_direct": 5,
+    "car_rental": 5,
+    "dining": 5,
+    "grocery": 5,
+    "gas": 5
+   },
+   "brands": {
+    "ihg": 10
+   },
+   "benefits": [
+    "Anniversary Free Night (up to 50,000 points)",
+    "Gold Elite status; Platinum after $15,000 and Diamond after $40,000 in yearly spend",
+    "4th night free on reward stays",
+    "$100 airline credit each year on $250+ of airline spend (through 2027)",
+    "$25 IHG food and beverage voucher each quarter",
+    "Up to $50 a year in United TravelBank cash",
+    "Global Entry, TSA PreCheck or NEXUS credit up to $120 every 4 years"
+   ],
+   "terms": [
+    "Other hotel and travel purchases earn 5x only through Dec 31, 2026; after that only airlines and car rentals do"
+   ],
+   "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ihg_traveler",
+   "name": "IHG One Rewards Traveler",
+   "shortName": "IHG Traveler",
+   "issuer": "Chase",
+   "network": "Mastercard",
+   "currency": "ihg",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 2,
+   "bonus": {
+    "dining": 3,
+    "gas": 3,
+    "grocery": 3
+   },
+   "brands": {
+    "ihg": 5
+   },
+   "benefits": [
+    "Silver Elite status",
+    "4th reward night free after $5,000 in yearly spend",
+    "Gold status and 10,000 points after $15,000 in yearly spend",
+    "$10 a month Instacart credit with Instacart+",
+    "Baggage delay, lost luggage, purchase protection, trip cancellation and interruption"
+   ],
+   "terms": [
+    "Utilities, internet, cable, phone and select streaming earn 3x through Dec 31, 2026"
+   ],
+   "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/traveler",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "world_of_hyatt",
+   "name": "World of Hyatt Credit Card",
+   "shortName": "World of Hyatt",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "hyatt",
+   "annualFee": 95,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 2,
+    "flights_direct": 2,
+    "transit_rideshare": 2
+   },
+   "brands": {
+    "hyatt": 4
+   },
+   "benefits": [
+    "Free Category 1-4 night each anniversary",
+    "Second free night after $15,000 in calendar-year spend",
+    "Discoverist status",
+    "5 tier-qualifying nights each year plus 2 per $5,000 spent",
+    "DashPass membership plus a DoorDash non-restaurant promo (activation required)"
+   ],
+   "terms": [
+    "2x also covers gym memberships"
+   ],
+   "sourceURL": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "aeroplan",
+   "name": "Aeroplan Card",
+   "shortName": "Aeroplan Card",
+   "issuer": "Chase",
+   "network": "Mastercard",
+   "currency": "aeroplan",
+   "annualFee": 195,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "travel": 3,
+    "grocery": 2,
+    "dining": 2,
+    "gas": 2
+   },
+   "brands": {
+    "air_canada": 3
+   },
+   "benefits": [
+    "Aeroplan 25K status",
+    "Free first checked bag on Air Canada for you and up to 8 companions",
+    "$100 a year in Air Canada credits ($50 each half year)",
+    "Global Entry, TSA PreCheck or NEXUS credit up to $120 every 4 years",
+    "15% off eligible Air Canada redemptions",
+    "Trip cancellation, trip delay, baggage delay, auto rental coverage, purchase protection"
+   ],
+   "terms": [
+    "Grocery and dining earn 3x through Dec 31, 2026, then 2x"
+   ],
+   "sourceURL": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "british_airways",
+   "name": "British Airways Visa Signature",
+   "shortName": "British Airways Visa",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "avios",
+   "annualFee": 95,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "hotels_direct": 2
+   },
+   "brands": {
+    "british_airways": 3
+   },
+   "benefits": [
+    "Up to $600 a year in Reward Flight credits ($100 economy, $200 business or First, three bookings)",
+    "2,500 anniversary Avios",
+    "Travel Together Ticket after $30,000 in yearly spend",
+    "Baggage delay, lost luggage, purchase protection, extended warranty"
+   ],
+   "terms": [
+    "3 Avios per $1 also applies to Aer Lingus and Iberia flights"
+   ],
+   "sourceURL": "https://creditcards.chase.com/travel-credit-cards/avios/british-airways",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ink_cash",
+   "name": "Ink Business Cash",
+   "shortName": "Ink Business Cash",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "chase_ur",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 1,
+   "bonus": {
+    "gas": 2,
+    "dining": 2
+   },
+   "benefits": [
+    "$20 a month Instacart credit with Instacart+ (through 2027)",
+    "Free employee cards",
+    "Auto rental coverage, roadside assistance, purchase protection, extended warranty"
+   ],
+   "terms": [
+    "5% on the first $25,000 a year at office supply stores and on internet, cable and phone",
+    "2% at gas stations and restaurants covers the first $25,000 a year",
+    "Points are valued here as transferable Ultimate Rewards. Without a Sapphire or Ink Preferred card they are worth 1 cent each.",
+    "Foreign transaction fee is not stated on the card page; 3% assumed"
+   ],
+   "sourceURL": "https://creditcards.chase.com/business-credit-cards/ink/cash",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "ink_unlimited",
+   "name": "Ink Business Unlimited",
+   "shortName": "Ink Business Unlimited",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "chase_ur",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 1.5,
+   "bonus": {},
+   "benefits": [
+    "$20 a month Instacart credit with Instacart+ (through 2027)",
+    "Free employee cards"
+   ],
+   "terms": [
+    "Points are valued here as transferable Ultimate Rewards. Without a Sapphire or Ink Preferred card they are worth 1 cent each.",
+    "Foreign transaction fee is not stated on the card page; 3% assumed"
+   ],
+   "sourceURL": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "ink_preferred",
+   "name": "Ink Business Preferred",
+   "shortName": "Ink Business Preferred",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "chase_ur",
+   "annualFee": 95,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "travel": 3
+   },
+   "benefits": [
+    "Cell phone protection",
+    "Trip cancellation and interruption, auto rental coverage, purchase protection, extended warranty",
+    "DashPass and a monthly DoorDash non-restaurant promo",
+    "Points transfer to airline and hotel partners"
+   ],
+   "terms": [
+    "3x covers the first $150,000 a year combined on travel, shipping, online advertising, and internet, cable and phone"
+   ],
+   "sourceURL": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "ink_premier",
+   "name": "Ink Business Premier",
+   "shortName": "Ink Business Premier",
+   "issuer": "Chase",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 195,
+   "fxFee": false,
+   "base": 2,
+   "bonus": {
+    "portal_hotels": 5,
+    "portal_flights": 5
+   },
+   "benefits": [
+    "Cell phone protection ($1,000 per claim)",
+    "Auto rental coverage, purchase protection, extended warranty",
+    "Free employee cards"
+   ],
+   "terms": [
+    "2.5% on single purchases of $5,000 or more",
+    "Rewards are cash back and do not transfer to travel partners",
+    "Foreign transaction fee is not stated on the card page; none assumed"
+   ],
+   "sourceURL": "https://creditcards.chase.com/business-credit-cards/ink/premier",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "amex_platinum",
+   "name": "American Express Platinum Card",
+   "shortName": "Amex Platinum",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "amex_mr",
+   "annualFee": 895,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "flights_direct": 5,
+    "portal_flights": 5,
+    "portal_hotels": 5
+   },
+   "benefits": [
+    "Up to $600 a year in hotel credits ($300 each half year, Fine Hotels + Resorts or The Hotel Collection)",
+    "Up to $200 a year in Uber Cash plus up to $120 for Uber One",
+    "Up to $400 a year Resy credit ($100 a quarter)",
+    "Up to $300 a year digital entertainment credit ($25 a month)",
+    "Up to $300 a year lululemon credit ($75 a quarter)",
+    "Up to $200 airline incidental fee credit",
+    "CLEAR+ credit up to $219; Oura Ring credit up to $200; Walmart+ credit",
+    "Global Entry or TSA PreCheck credit",
+    "Centurion Lounges, 10 Delta Sky Club visits, Priority Pass (enrollment)",
+    "Marriott Gold and Hilton Gold status",
+    "Trip delay, trip cancellation and interruption, cell phone protection, purchase and return protection, extended warranty, car rental coverage"
+   ],
+   "terms": [
+    "$195 for each additional Platinum Card",
+    "5x on flights covers up to $500,000 a year",
+    "Most credits require enrollment and reset by calendar period"
+   ],
+   "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "amex_gold",
+   "name": "American Express Gold Card",
+   "shortName": "Amex Gold",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "amex_mr",
+   "annualFee": 325,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 4,
+    "grocery": 4,
+    "flights_direct": 3,
+    "portal_flights": 3,
+    "portal_hotels": 5
+   },
+   "benefits": [
+    "$120 a year dining credit ($10 a month at Grubhub, Five Guys, The Cheesecake Factory and others)",
+    "$120 a year Uber Cash ($10 a month)",
+    "$100 a year Resy credit ($50 each half year)",
+    "$84 a year Dunkin' credit ($7 a month)",
+    "$100 credit with The Hotel Collection on stays of 2+ nights",
+    "Trip delay, baggage insurance, car rental coverage, purchase protection, extended warranty",
+    "Points transfer to airline and hotel partners"
+   ],
+   "terms": [
+    "4x at restaurants covers up to $50,000 a year",
+    "4x at U.S. supermarkets covers up to $25,000 a year",
+    "Most credits require enrollment"
+   ],
+   "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+   "verified": "2026-11-29",
+   "usOnly": [
+    "grocery",
+    "whole_foods"
+   ]
+  },
+  {
+   "id": "amex_green",
+   "name": "American Express Green Card",
+   "shortName": "Amex Green",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "amex_mr",
+   "annualFee": 150,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "travel": 3,
+    "transit_rideshare": 3,
+    "dining": 3
+   },
+   "benefits": [
+    "CLEAR+ credit",
+    "Trip delay insurance, car rental coverage, purchase protection"
+   ],
+   "terms": [
+    "Not checked against the issuer page today"
+   ],
+   "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/green/"
+  },
+  {
+   "id": "blue_cash_everyday",
+   "name": "Blue Cash Everyday",
+   "shortName": "Blue Cash Everyday",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 1,
+   "bonus": {
+    "grocery": 3,
+    "gas": 3,
+    "online_shopping": 3
+   },
+   "benefits": [
+    "Up to $7 a month back on Disney+, Hulu or ESPN+ subscriptions",
+    "Car rental coverage, purchase protection"
+   ],
+   "terms": [
+    "3% covers up to $6,000 a year in each category, then 1%",
+    "2.7% foreign transaction fee",
+    "Supermarket and gas bonuses are U.S. only"
+   ],
+   "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+   "verified": "2026-11-29",
+   "usOnly": [
+    "grocery",
+    "whole_foods",
+    "gas"
+   ]
+  },
+  {
+   "id": "blue_cash_preferred",
+   "name": "Blue Cash Preferred",
+   "shortName": "Blue Cash Preferred",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "cash",
+   "annualFee": 95,
+   "fxFee": true,
+   "base": 1,
+   "bonus": {
+    "grocery": 6,
+    "streaming": 6,
+    "transit_rideshare": 3,
+    "gas": 3
+   },
+   "benefits": [
+    "Up to $10 a month back on Disney+, Hulu or ESPN+ subscriptions",
+    "Car rental coverage, purchase and return protection, extended warranty"
+   ],
+   "terms": [
+    "$0 annual fee the first year",
+    "6% at U.S. supermarkets covers up to $6,000 a year, then 1%",
+    "2.7% foreign transaction fee",
+    "Supermarket and gas bonuses are U.S. only"
+   ],
+   "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
+   "verified": "2026-11-29",
+   "usOnly": [
+    "grocery",
+    "whole_foods",
+    "gas"
+   ]
+  },
+  {
+   "id": "delta_blue",
+   "name": "Delta SkyMiles Blue",
+   "shortName": "Delta SkyMiles Blue",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "delta",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 2
+   },
+   "brands": {
+    "delta": 2
+   },
+   "benefits": [
+    "20% back on Delta inflight food and drinks",
+    "Car rental coverage, purchase protection, extended warranty"
+   ],
+   "terms": [],
+   "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "delta_gold",
+   "name": "Delta SkyMiles Gold",
+   "shortName": "Delta SkyMiles Gold",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "delta",
+   "annualFee": 150,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 2,
+    "grocery": 2
+   },
+   "brands": {
+    "delta": 2
+   },
+   "benefits": [
+    "First checked bag free",
+    "$200 Delta Flight Credit after $10,000 in yearly spend",
+    "Up to $100 a year Delta Stays credit",
+    "Up to $120 a year rideshare credit ($10 a month, enrollment)",
+    "15% off award travel",
+    "Priority boarding",
+    "Baggage insurance, car rental coverage, purchase protection, extended warranty"
+   ],
+   "terms": [
+    "$0 annual fee the first year",
+    "Supermarket bonus is U.S. only"
+   ],
+   "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
+   "verified": "2026-11-29",
+   "usOnly": [
+    "grocery",
+    "whole_foods"
+   ]
+  },
+  {
+   "id": "delta_platinum",
+   "name": "Delta SkyMiles Platinum",
+   "shortName": "Delta SkyMiles Platinum",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "delta",
+   "annualFee": 350,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "hotels_direct": 3,
+    "dining": 2,
+    "grocery": 2
+   },
+   "brands": {
+    "delta": 3
+   },
+   "benefits": [
+    "Companion Certificate each year after renewal",
+    "First checked bag free",
+    "$2,500 MQD Headstart and 1 MQD per $20 spent",
+    "Up to $150 a year Delta Stays credit",
+    "Up to $120 a year Resy and $120 rideshare credits ($10 a month each)",
+    "Global Entry or TSA PreCheck credit",
+    "15% off award travel",
+    "Trip delay, cell phone protection, baggage insurance, car rental coverage"
+   ],
+   "terms": [
+    "Supermarket bonus is U.S. only",
+    "Resy, rideshare and Hertz benefits require enrollment"
+   ],
+   "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/",
+   "verified": "2026-11-29",
+   "usOnly": [
+    "grocery",
+    "whole_foods"
+   ]
+  },
+  {
+   "id": "delta_reserve",
+   "name": "Delta SkyMiles Reserve",
+   "shortName": "Delta SkyMiles Reserve",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "delta",
+   "annualFee": 650,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {},
+   "brands": {
+    "delta": 3
+   },
+   "benefits": [
+    "15 Delta Sky Club visits a year (unlimited after $75,000 in spend)",
+    "Centurion Lounge access when flying Delta",
+    "Companion Certificate each year after renewal",
+    "$2,500 MQD Headstart and 1 MQD per $10 spent",
+    "$240 a year Resy credit ($20 a month)",
+    "$200 a year Delta Stays credit",
+    "$120 a year rideshare credit",
+    "First checked bag free",
+    "Trip delay, trip cancellation, cell phone protection, return protection"
+   ],
+   "terms": [
+    "$175 for each additional Reserve card"
+   ],
+   "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "hilton_honors",
+   "name": "Hilton Honors American Express Card",
+   "shortName": "Hilton Honors Card",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "hilton",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 3,
+   "bonus": {
+    "dining": 5,
+    "gas": 5,
+    "grocery": 5
+   },
+   "brands": {
+    "hilton": 7
+   },
+   "benefits": [
+    "Hilton Silver status",
+    "Gold status after $20,000 in calendar-year spend"
+   ],
+   "terms": [
+    "5x at restaurants, gas stations and supermarkets is U.S. only"
+   ],
+   "sourceURL": "https://www.hilton.com/en/hilton-honors/credit-cards/",
+   "verified": "2026-11-29",
+   "usOnly": [
+    "dining",
+    "gas",
+    "grocery",
+    "whole_foods"
+   ]
+  },
+  {
+   "id": "hilton_surpass",
+   "name": "Hilton Honors Surpass",
+   "shortName": "Hilton Honors Surpass",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "hilton",
+   "annualFee": 150,
+   "fxFee": false,
+   "base": 3,
+   "bonus": {
+    "dining": 6,
+    "gas": 6,
+    "grocery": 6,
+    "online_shopping": 4
+   },
+   "brands": {
+    "hilton": 12
+   },
+   "benefits": [
+    "Hilton Gold status",
+    "Up to $200 a year in Hilton credits ($50 a quarter)",
+    "Free Night Reward after $15,000 in calendar-year spend",
+    "Diamond status after $40,000 in spend",
+    "National Emerald Club Executive status"
+   ],
+   "terms": [
+    "6x at restaurants, gas stations and supermarkets and 4x online retail are U.S. only"
+   ],
+   "sourceURL": "https://www.hilton.com/en/hilton-honors/credit-cards/",
+   "verified": "2026-11-29",
+   "usOnly": [
+    "dining",
+    "gas",
+    "grocery",
+    "whole_foods",
+    "online_shopping"
+   ]
+  },
+  {
+   "id": "hilton_aspire",
+   "name": "Hilton Honors Aspire",
+   "shortName": "Hilton Honors Aspire",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "hilton",
+   "annualFee": 550,
+   "fxFee": false,
+   "base": 3,
+   "bonus": {
+    "flights_direct": 7,
+    "car_rental": 7,
+    "dining": 7
+   },
+   "brands": {
+    "hilton": 14
+   },
+   "benefits": [
+    "Hilton Diamond status",
+    "Free Night Reward each year, plus two more at $30,000 and $60,000 in spend",
+    "Up to $400 a year in Hilton resort credits ($200 each half year)",
+    "Up to $200 a year in flight credits ($50 a quarter)",
+    "CLEAR+ credit up to $219",
+    "National Emerald Club Executive status"
+   ],
+   "terms": [
+    "7x at restaurants is U.S. only"
+   ],
+   "sourceURL": "https://www.hilton.com/en/hilton-honors/credit-cards/",
+   "verified": "2026-11-29",
+   "usOnly": [
+    "dining"
+   ]
+  },
+  {
+   "id": "hilton_business",
+   "name": "Hilton Honors Business",
+   "shortName": "Hilton Honors Business",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "hilton",
+   "annualFee": 195,
+   "fxFee": false,
+   "base": 5,
+   "bonus": {},
+   "brands": {
+    "hilton": 12
+   },
+   "benefits": [
+    "Hilton Gold status",
+    "Up to $240 a year in Hilton credits ($60 a quarter)",
+    "Diamond status after $40,000 in spend"
+   ],
+   "terms": [
+    "5x on other purchases covers the first $100,000 a year, then 3x"
+   ],
+   "sourceURL": "https://www.hilton.com/en/hilton-honors/credit-cards/",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "bonvoy_bevy",
+   "name": "Marriott Bonvoy Bevy",
+   "shortName": "Bonvoy Bevy",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "marriott",
+   "annualFee": 250,
+   "fxFee": false,
+   "base": 2,
+   "bonus": {
+    "marriott_hotels": 6,
+    "dining": 4,
+    "grocery": 4
+   },
+   "benefits": [
+    "Gold Elite status and 15 Elite Night Credits",
+    "Free Night Award (up to 50,000 points) after $15,000 in yearly spend",
+    "1,000 bonus points per paid stay booked directly",
+    "Trip delay, baggage insurance, car rental coverage, purchase protection, extended warranty"
+   ],
+   "terms": [
+    "4x covers the first $15,000 a year of restaurant and U.S. supermarket spend combined, then 2x"
+   ],
+   "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy/",
+   "verified": "2026-11-29",
+   "usOnly": [
+    "grocery",
+    "whole_foods"
+   ],
+   "categoryNotes": {
+    "dining": "Bevy 4x covers the first $15,000 a year of restaurant and U.S. supermarket spend combined, then 2x.",
+    "grocery": "Bevy 4x covers the first $15,000 a year of restaurant and U.S. supermarket spend combined, then 2x.",
+    "whole_foods": "Bevy 4x covers the first $15,000 a year of restaurant and U.S. supermarket spend combined, then 2x."
+   }
+  },
+  {
+   "id": "bonvoy_brilliant",
+   "name": "Marriott Bonvoy Brilliant",
+   "shortName": "Bonvoy Brilliant",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "marriott",
+   "annualFee": 650,
+   "fxFee": false,
+   "base": 2,
+   "bonus": {
+    "marriott_hotels": 6,
+    "dining": 3,
+    "flights_direct": 3
+   },
+   "benefits": [
+    "Free night each year (up to 85,000 points)",
+    "Platinum Elite status and 25 Elite Night Credits",
+    "Up to $300 a year in dining credits ($25 a month)",
+    "Priority Pass",
+    "$100 property credit at Ritz-Carlton or St. Regis on 2+ night stays",
+    "Global Entry or TSA PreCheck credit",
+    "Trip cancellation, trip delay, cell phone protection, return protection"
+   ],
+   "terms": [],
+   "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "amex_business_gold",
+   "name": "American Express Business Gold",
+   "shortName": "Amex Business Gold",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "amex_mr",
+   "annualFee": 375,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "portal_flights": 3,
+    "portal_hotels": 3
+   },
+   "benefits": [
+    "Up to $20 a month at Grubhub, office supply stores and UPS (enrollment)",
+    "Up to $300 a year for ChatGPT Business and $150 for Squarespace (enrollment)",
+    "Walmart+ credit",
+    "Cell phone protection, trip delay, baggage insurance, car rental coverage"
+   ],
+   "terms": [
+    "4x on your top 2 of 6 categories each billing cycle (U.S. restaurants, U.S. gas, transit, advertising, electronics and software, wireless), up to $150,000 a year. Set your categories under Edit rates.",
+    "Employee cards cost $95 each"
+   ],
+   "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "amex_business_platinum",
+   "name": "American Express Business Platinum",
+   "shortName": "Amex Business Platinum",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "amex_mr",
+   "annualFee": 895,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "portal_flights": 5,
+    "portal_hotels": 5
+   },
+   "benefits": [
+    "Centurion Lounges, Delta Sky Club visits and Priority Pass",
+    "Statement credits for Dell, Indeed, Adobe, wireless and airline fees",
+    "Marriott Gold and Hilton Gold status"
+   ],
+   "terms": [
+    "Not checked against the issuer page today",
+    "Higher rate on single purchases of $5,000 or more and select business categories"
+   ],
+   "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+   "business": true
+  },
+  {
+   "id": "blue_business_plus",
+   "name": "Blue Business Plus",
+   "shortName": "Blue Business Plus",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "amex_mr",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 2,
+   "bonus": {},
+   "benefits": [
+    "Purchase protection, extended warranty, car rental coverage"
+   ],
+   "terms": [
+    "2x covers the first $50,000 a year, then 1x",
+    "Foreign transaction fee is not stated on the card page; 2.7% assumed"
+   ],
+   "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "blue_business_cash",
+   "name": "Blue Business Cash",
+   "shortName": "Blue Business Cash",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 2,
+   "bonus": {},
+   "benefits": [
+    "Purchase protection, extended warranty, car rental coverage"
+   ],
+   "terms": [
+    "2% covers the first $50,000 a year, then 1%",
+    "Annual fee and foreign transaction fee are not stated on the card page; $0 and 2.7% assumed"
+   ],
+   "sourceURL": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "venture_x",
+   "name": "Capital One Venture X",
+   "shortName": "Venture X",
+   "issuer": "Capital One",
+   "network": "Visa",
+   "currency": "capital_one",
+   "annualFee": 395,
+   "fxFee": false,
+   "base": 2,
+   "bonus": {
+    "portal_hotels": 10,
+    "portal_flights": 5
+   },
+   "benefits": [
+    "Capital One Lounges and Priority Pass (enrollment) for the primary cardholder",
+    "$300 a year Capital One Travel credit and 10,000 anniversary miles",
+    "Up to $100 experience credit on Premier Collection stays",
+    "Hertz status upgrade",
+    "Cell phone protection and Visa Infinite travel protections",
+    "Miles transfer to airline and hotel partners"
+   ],
+   "terms": [
+    "10x on hotels and rental cars and 5x on flights and vacation rentals require booking through Capital One Travel",
+    "The $300 travel credit and anniversary miles were not confirmed in today's page read"
+   ],
+   "sourceURL": "https://www.capitalone.com/credit-cards/venture-x/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "venture",
+   "name": "Capital One Venture",
+   "shortName": "Venture",
+   "issuer": "Capital One",
+   "network": "Visa",
+   "currency": "capital_one",
+   "annualFee": 95,
+   "fxFee": false,
+   "base": 2,
+   "bonus": {
+    "portal_hotels": 5
+   },
+   "benefits": [
+    "Global Entry or TSA PreCheck credit up to $120",
+    "$50 experience credit on Lifestyle Collection stays",
+    "Hertz Five Star status",
+    "Auto rental collision coverage, travel accident insurance, extended warranty",
+    "Miles transfer to airline and hotel partners"
+   ],
+   "terms": [
+    "5x requires booking hotels, vacation rentals or rental cars through Capital One Travel"
+   ],
+   "sourceURL": "https://www.capitalone.com/credit-cards/venture/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ventureone",
+   "name": "Capital One VentureOne",
+   "shortName": "VentureOne",
+   "issuer": "Capital One",
+   "network": "Mastercard",
+   "currency": "capital_one",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1.25,
+   "bonus": {
+    "portal_hotels": 5
+   },
+   "benefits": [
+    "Miles transfer to airline and hotel partners"
+   ],
+   "terms": [
+    "5x requires booking hotels, vacation rentals or rental cars through Capital One Travel",
+    "Issued as Visa or Mastercard; change the network under Edit if yours differs"
+   ],
+   "sourceURL": "https://www.capitalone.com/credit-cards/ventureone/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "savor",
+   "name": "Capital One Savor",
+   "shortName": "Savor",
+   "issuer": "Capital One",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "grocery": 3,
+    "dining": 3,
+    "entertainment": 3,
+    "streaming": 3,
+    "portal_hotels": 5
+   },
+   "benefits": [
+    "8% on Capital One Entertainment purchases",
+    "Hertz Five Star status",
+    "Extended warranty, travel accident insurance"
+   ],
+   "terms": [
+    "Grocery bonus excludes superstores such as Walmart and Target",
+    "Mobile wallets and third-party readers may not earn the bonus rate"
+   ],
+   "sourceURL": "https://www.capitalone.com/credit-cards/savor/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "quicksilver",
+   "name": "Capital One Quicksilver",
+   "shortName": "Quicksilver",
+   "issuer": "Capital One",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1.5,
+   "bonus": {
+    "portal_hotels": 5
+   },
+   "benefits": [
+    "Hertz Five Star status",
+    "Extended warranty, travel accident insurance"
+   ],
+   "terms": [],
+   "sourceURL": "https://www.capitalone.com/credit-cards/quicksilver/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "quicksilver_one",
+   "name": "Capital One QuicksilverOne",
+   "shortName": "QuicksilverOne",
+   "issuer": "Capital One",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 39,
+   "fxFee": false,
+   "base": 1.5,
+   "bonus": {},
+   "benefits": [],
+   "terms": [
+    "Foreign transaction fee is not listed on the card page; none assumed"
+   ],
+   "sourceURL": "https://www.capitalone.com/credit-cards/quicksilverone/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "citi_strata_elite",
+   "name": "Citi Strata Elite",
+   "shortName": "Strata Elite",
+   "issuer": "Citi",
+   "network": "Mastercard",
+   "currency": "citi_ty",
+   "annualFee": 595,
+   "fxFee": false,
+   "base": 1.5,
+   "bonus": {
+    "portal_hotels": 12,
+    "portal_flights": 6,
+    "dining": 3
+   },
+   "benefits": [
+    "Up to $300 a year hotel benefit (2+ nights via Citi Travel)",
+    "Up to $200 a year Splurge credit (up to two brands)",
+    "Up to $200 a year Blacklane credit ($100 each half year)",
+    "Global Entry or TSA PreCheck credit up to $120 every 4 years",
+    "Priority Pass Select",
+    "4 Admirals Club passes a year",
+    "Trip delay, trip cancellation and interruption, lost luggage, car rental coverage, extended warranty"
+   ],
+   "terms": [
+    "Restaurants earn 6x on Friday and Saturday nights, 6 PM to 6 AM ET",
+    "Annual fee is not shown on the card page; $595 from earlier research"
+   ],
+   "sourceURL": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "citi_strata_premier",
+   "name": "Citi Strata Premier",
+   "shortName": "Strata Premier",
+   "issuer": "Citi",
+   "network": "Mastercard",
+   "currency": "citi_ty",
+   "annualFee": 95,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "portal_hotels": 10,
+    "flights_direct": 3,
+    "hotels_direct": 3,
+    "dining": 3,
+    "grocery": 3,
+    "gas": 3,
+    "ev_charging": 3
+   },
+   "benefits": [
+    "$100 off one hotel stay of $500+ each year via Citi Travel",
+    "Trip cancellation and interruption, trip delay, lost luggage, car rental coverage",
+    "Points transfer to airline and hotel partners"
+   ],
+   "terms": [
+    "10x requires booking hotels, car rentals or attractions through Citi Travel"
+   ],
+   "sourceURL": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "citi_strata",
+   "name": "Citi Strata",
+   "shortName": "Citi Strata",
+   "issuer": "Citi",
+   "network": "Mastercard",
+   "currency": "citi_ty",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 1,
+   "bonus": {
+    "portal_hotels": 5,
+    "grocery": 3,
+    "gas": 3,
+    "ev_charging": 3,
+    "transit_rideshare": 3,
+    "dining": 2
+   },
+   "benefits": [
+    "Points transfer to partners"
+   ],
+   "terms": [
+    "3x also applies to one self-select category you can change each quarter. Set it under Edit rates.",
+    "Foreign transaction fee amount is blank on the card page; 3% assumed"
+   ],
+   "sourceURL": "https://www.citi.com/credit-cards/citi-strata-credit-card",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "citi_double_cash",
+   "name": "Citi Double Cash",
+   "shortName": "Double Cash",
+   "issuer": "Citi",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 2,
+   "bonus": {
+    "portal_hotels": 5
+   },
+   "benefits": [
+    "Extended warranty"
+   ],
+   "terms": [
+    "2% is 1% when you buy plus 1% as you pay",
+    "Rewards are ThankYou points, valued here as cash",
+    "Foreign transaction fee amount is blank on the card page; 3% assumed"
+   ],
+   "sourceURL": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "citi_custom_cash",
+   "name": "Citi Custom Cash",
+   "shortName": "Custom Cash",
+   "issuer": "Citi",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 1,
+   "bonus": {},
+   "benefits": [],
+   "terms": [
+    "Closed to new applicants since May 28, 2026",
+    "5% on your top eligible category each billing cycle, up to $500 of spend. Set that category under Edit rates.",
+    "Rates are from earlier research; the card page no longer lists them"
+   ],
+   "sourceURL": "https://www.citi.com/credit-cards/citi-custom-cash-credit-card"
+  },
+  {
+   "id": "costco_anywhere",
+   "name": "Costco Anywhere Visa",
+   "shortName": "Costco Visa",
+   "issuer": "Citi",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "gas": 4,
+    "ev_charging": 4,
+    "dining": 3,
+    "travel": 3
+   },
+   "brands": {
+    "costco": 2,
+    "costco_gas": 5
+   },
+   "benefits": [
+    "Doubles as your Costco membership ID",
+    "Purchase protection, car rental insurance, roadside assistance dispatch"
+   ],
+   "terms": [
+    "Requires a paid Costco membership",
+    "5% Costco gas and 4% other gas and EV charging cover $7,000 a year combined, then 1%",
+    "Cash back arrives once a year as a certificate after the February statement"
+   ],
+   "sourceURL": "https://www.citi.com/credit-cards/citi-costco-anywhere-visa-credit-card",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "aa_mileup",
+   "name": "AAdvantage MileUp",
+   "shortName": "AAdvantage MileUp",
+   "issuer": "Citi",
+   "network": "Mastercard",
+   "currency": "american",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 1,
+   "bonus": {
+    "grocery": 2
+   },
+   "brands": {
+    "american": 2
+   },
+   "benefits": [
+    "25% off inflight food and drinks"
+   ],
+   "terms": [
+    "3% foreign transaction fee"
+   ],
+   "sourceURL": "https://creditcards.aa.com/citi-mileup-card-american-airlines-direct/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "aa_platinum_select",
+   "name": "Citi AAdvantage Platinum Select",
+   "shortName": "AA Platinum Select",
+   "issuer": "Citi",
+   "network": "Mastercard",
+   "currency": "american",
+   "annualFee": 99,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 2,
+    "gas": 2
+   },
+   "brands": {
+    "american": 2
+   },
+   "benefits": [
+    "First checked bag free on domestic itineraries for you and up to 4 companions",
+    "Preferred boarding",
+    "$125 flight discount after $20,000 in yearly spend",
+    "Up to $180 a year in Turo credits ($30 per rental)",
+    "25% off inflight food and drinks"
+   ],
+   "terms": [
+    "$0 annual fee for the first 12 months"
+   ],
+   "sourceURL": "https://creditcards.aa.com/credit-cards/citi-platinum-card-american-airlines-direct/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "aa_globe",
+   "name": "Citi AAdvantage Globe",
+   "shortName": "AA Globe",
+   "issuer": "Citi",
+   "network": "Mastercard",
+   "currency": "american",
+   "annualFee": 350,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 2,
+    "transit_rideshare": 2
+   },
+   "brands": {
+    "american": 3
+   },
+   "benefits": [
+    "4 Admirals Club Globe passes a year",
+    "Companion certificate from the second year ($99 plus taxes)",
+    "First checked bag free on domestic flights for you and up to 8 companions",
+    "Up to $100 a year Splurge credit, $240 Turo, $100 inflight",
+    "Global Entry or TSA PreCheck credit",
+    "Trip cancellation, trip delay, lost luggage, car rental coverage"
+   ],
+   "terms": [
+    "6x on AAdvantage Hotels bookings"
+   ],
+   "sourceURL": "https://creditcards.aa.com/credit-cards/citi-globe-card-american-airlines-direct/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "aa_executive",
+   "name": "Citi AAdvantage Executive",
+   "shortName": "AA Executive",
+   "issuer": "Citi",
+   "network": "Mastercard",
+   "currency": "american",
+   "annualFee": 695,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {},
+   "brands": {
+    "american": 4
+   },
+   "benefits": [
+    "Admirals Club membership",
+    "First checked bag free and priority check-in, screening and boarding for you and up to 8 companions",
+    "Up to $500 a year for American Airlines Vacations ($250 each half year)",
+    "$200 a year dining via inKind",
+    "Up to $180 a year Lyft, $120 Avis or Budget, $100 inflight",
+    "Global Entry or TSA PreCheck credit",
+    "Trip cancellation, trip delay, lost baggage, car rental insurance"
+   ],
+   "terms": [
+    "12x on AAdvantage hotels and cars",
+    "5x on American after $150,000 in calendar-year spend",
+    "Authorized users cost $175 each"
+   ],
+   "sourceURL": "https://creditcards.aa.com/citi-executive-card-american-airlines-direct/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bofa_customized_cash",
+   "name": "Bank of America Customized Cash Rewards",
+   "shortName": "BofA Customized Cash",
+   "issuer": "Bank of America",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 1,
+   "bonus": {
+    "grocery": 2,
+    "wholesale_club": 2
+   },
+   "benefits": [
+    "BofA Rewards (Preferred Rewards) members earn 25% to 75% more"
+   ],
+   "terms": [
+    "3% in one category you choose (gas and EV charging, online shopping, dining, travel, drug stores, or home improvement). Set it under Edit rates.",
+    "3% and 2% cover the first $2,500 of combined spend each quarter",
+    "Foreign transaction fee is not listed on the card page; 3% assumed"
+   ],
+   "sourceURL": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bofa_unlimited_cash",
+   "name": "Bank of America Unlimited Cash Rewards",
+   "shortName": "BofA Unlimited Cash",
+   "issuer": "Bank of America",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 1.5,
+   "bonus": {},
+   "benefits": [
+    "BofA Rewards (Preferred Rewards) members earn 25% to 75% more"
+   ],
+   "terms": [
+    "Foreign transaction fee is not listed on the card page; 3% assumed"
+   ],
+   "sourceURL": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bofa_travel_rewards",
+   "name": "Bank of America Travel Rewards",
+   "shortName": "BofA Travel Rewards",
+   "issuer": "Bank of America",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1.5,
+   "bonus": {},
+   "benefits": [
+    "BofA Rewards (Preferred Rewards) members earn 25% to 75% more"
+   ],
+   "terms": [
+    "Points are worth 1 cent each toward travel and dining statement credits"
+   ],
+   "sourceURL": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bofa_premium_rewards",
+   "name": "Bank of America Premium Rewards",
+   "shortName": "BofA Premium Rewards",
+   "issuer": "Bank of America",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 95,
+   "fxFee": false,
+   "base": 1.5,
+   "bonus": {
+    "travel": 2,
+    "dining": 2
+   },
+   "benefits": [
+    "Up to $100 a year in airline incidental credits",
+    "Global Entry or TSA PreCheck credit up to $100 every 4 years",
+    "Travel insurance and purchase protections",
+    "BofA Rewards (Preferred Rewards) members earn 25% to 75% more"
+   ],
+   "terms": [
+    "Points are worth 1 cent each"
+   ],
+   "sourceURL": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bofa_premium_rewards_elite",
+   "name": "Bank of America Premium Rewards Elite",
+   "shortName": "BofA Premium Rewards Elite",
+   "issuer": "Bank of America",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 550,
+   "fxFee": false,
+   "base": 1.5,
+   "bonus": {
+    "travel": 2,
+    "dining": 2
+   },
+   "benefits": [
+    "Up to $300 a year in airline incidental credits",
+    "Up to $150 a year in lifestyle credits",
+    "Up to 4 Priority Pass Select memberships",
+    "20% off airfare paid with points",
+    "Global Entry or TSA PreCheck credit up to $120 every 4 years",
+    "BofA Rewards (Preferred Rewards) members earn 25% to 75% more"
+   ],
+   "terms": [
+    "The card page currently shows this card as unavailable to new applicants"
+   ],
+   "sourceURL": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "wf_active_cash",
+   "name": "Wells Fargo Active Cash",
+   "shortName": "Active Cash",
+   "issuer": "Wells Fargo",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 2,
+   "bonus": {},
+   "benefits": [
+    "Cell phone protection",
+    "Auto rental collision damage waiver, roadside dispatch"
+   ],
+   "terms": [
+    "Foreign transaction fee is not stated on the card page; 3% assumed"
+   ],
+   "sourceURL": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "wf_autograph",
+   "name": "Wells Fargo Autograph",
+   "shortName": "Autograph",
+   "issuer": "Wells Fargo",
+   "network": "Visa",
+   "currency": "wells_fargo",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 3,
+    "travel": 3,
+    "gas": 3,
+    "ev_charging": 3,
+    "transit_rideshare": 3,
+    "streaming": 3
+   },
+   "benefits": [
+    "Cell phone protection (up to $600, $25 deductible)",
+    "Auto rental collision damage waiver, roadside dispatch",
+    "Points transfer to partners"
+   ],
+   "terms": [
+    "3x also applies to phone plans"
+   ],
+   "sourceURL": "https://creditcards.wellsfargo.com/autograph-visa-credit-card",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "wf_autograph_journey",
+   "name": "Wells Fargo Autograph Journey",
+   "shortName": "Autograph Journey",
+   "issuer": "Wells Fargo",
+   "network": "Visa",
+   "currency": "wells_fargo",
+   "annualFee": 95,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "hotels_direct": 5,
+    "flights_direct": 4,
+    "dining": 3,
+    "travel": 3
+   },
+   "benefits": [
+    "$50 airline credit each year after a $50+ airline purchase",
+    "Trip cancellation and interruption, lost baggage, auto rental damage waiver",
+    "Points transfer to partners"
+   ],
+   "terms": [],
+   "sourceURL": "https://creditcards.wellsfargo.com/autograph-journey-visa-credit-card",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "usb_altitude_connect",
+   "name": "U.S. Bank Altitude Connect",
+   "shortName": "Altitude Connect",
+   "issuer": "U.S. Bank",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "travel": 4,
+    "gas": 4,
+    "ev_charging": 4,
+    "dining": 2,
+    "grocery": 2,
+    "streaming": 2,
+    "portal_hotels": 5
+   },
+   "benefits": [
+    "Priority Pass membership (enrollment required)",
+    "TSA PreCheck or Global Entry credit",
+    "Trip cancellation and interruption, trip delay"
+   ],
+   "terms": [
+    "4x at gas stations and EV charging covers the first $1,000 each quarter",
+    "Points are valued at 1 cent each"
+   ],
+   "sourceURL": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "usb_altitude_go",
+   "name": "U.S. Bank Altitude Go",
+   "shortName": "Altitude Go",
+   "issuer": "U.S. Bank",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 4,
+    "grocery": 2,
+    "gas": 2,
+    "ev_charging": 2,
+    "streaming": 2
+   },
+   "benefits": [
+    "$15 streaming credit each year after 11 straight months of streaming purchases"
+   ],
+   "terms": [
+    "4x on dining covers the first $2,000 each quarter",
+    "Grocery and gas bonuses exclude supercenters and wholesale clubs",
+    "Foreign transaction fee is not stated on the card page; none assumed"
+   ],
+   "sourceURL": "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "usb_cash_plus",
+   "name": "U.S. Bank Cash+",
+   "shortName": "Cash+",
+   "issuer": "U.S. Bank",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 1,
+   "bonus": {},
+   "benefits": [
+    "5% on prepaid travel booked in the Travel Center"
+   ],
+   "terms": [
+    "5% on two categories you choose each quarter (first $2,000 combined) and 2% on one everyday category (grocery stores, restaurants, or gas and EV charging). Set them under Edit rates.",
+    "You must enroll each quarter or everything earns 1%",
+    "Foreign transaction fee is not stated on the card page; 3% assumed"
+   ],
+   "sourceURL": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "usb_smartly",
+   "name": "U.S. Bank Smartly Visa",
+   "shortName": "Smartly",
+   "issuer": "U.S. Bank",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 2,
+   "bonus": {},
+   "benefits": [],
+   "terms": [
+    "Up to 4% on the first $10,000 each cycle with a Smartly Savings account and qualifying balances. Raise the base rate under Edit rates if that applies to you.",
+    "Foreign transaction fee is not stated on the card page; 3% assumed"
+   ],
+   "sourceURL": "https://www.usbank.com/credit-cards/bank-smartly-visa-signature-credit-card.html",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "discover_it",
+   "name": "Discover it Cash Back",
+   "shortName": "Discover it",
+   "issuer": "Discover",
+   "network": "Discover",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {},
+   "benefits": [
+    "Cashback Match doubles all cash back earned in the first year"
+   ],
+   "terms": [
+    "5% in rotating categories each quarter after activation, up to the quarterly maximum. The card page does not list the categories; add the current quarter under Edit rates.",
+    "Discover is not accepted everywhere abroad"
+   ],
+   "sourceURL": "https://www.discover.com/credit-cards/cash-back/it-card.html",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "jetblue_card",
+   "name": "JetBlue Card",
+   "shortName": "JetBlue Card",
+   "issuer": "Barclays",
+   "network": "Mastercard",
+   "currency": "jetblue",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 2,
+    "grocery": 2
+   },
+   "brands": {
+    "jetblue": 3
+   },
+   "benefits": [
+    "50% off eligible inflight purchases"
+   ],
+   "terms": [
+    "Annual fee amount is not shown on the card page; $0 from earlier research"
+   ],
+   "sourceURL": "https://cards.barclaycardus.com/banking/cards/jetblue-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "jetblue_plus",
+   "name": "JetBlue Plus Card",
+   "shortName": "JetBlue Plus Card",
+   "issuer": "Barclays",
+   "network": "Mastercard",
+   "currency": "jetblue",
+   "annualFee": 99,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 2,
+    "grocery": 2
+   },
+   "brands": {
+    "jetblue": 6
+   },
+   "benefits": [
+    "Free first checked bag for you and up to 3 companions",
+    "5,000 bonus points each anniversary",
+    "10% of points back after award travel",
+    "$100 credit each year after a JetBlue Vacations package",
+    "50% off eligible inflight purchases"
+   ],
+   "terms": [],
+   "sourceURL": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "jetblue_premier",
+   "name": "JetBlue Premier Card",
+   "shortName": "JetBlue Premier Card",
+   "issuer": "Barclays",
+   "network": "Mastercard",
+   "currency": "jetblue",
+   "annualFee": 499,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 2,
+    "grocery": 2
+   },
+   "brands": {
+    "jetblue": 6
+   },
+   "benefits": [
+    "Priority Pass Select",
+    "Free first checked bag for you and up to 3 companions and Group A boarding",
+    "Up to $300 a year in Paisly credits",
+    "5,000 bonus points each anniversary",
+    "Global Entry or TSA PreCheck credit up to $120 every 4 years"
+   ],
+   "terms": [
+    "$150 for each authorized user"
+   ],
+   "sourceURL": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "wyndham_earner",
+   "name": "Wyndham Rewards Earner",
+   "shortName": "Wyndham Rewards Earner",
+   "issuer": "Barclays",
+   "network": "Visa",
+   "currency": "wyndham",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 3,
+    "grocery": 3,
+    "gas": 3
+   },
+   "brands": {
+    "wyndham": 5
+   },
+   "benefits": [
+    "Wyndham Gold status",
+    "7,500 bonus points each anniversary year after $15,000 in spend",
+    "10% fewer points for free nights"
+   ],
+   "terms": [],
+   "sourceURL": "https://www.wyndhamrewardscreditcard.com/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "wyndham_earner_plus",
+   "name": "Wyndham Rewards Earner Plus",
+   "shortName": "Wyndham Rewards Earner Plus",
+   "issuer": "Barclays",
+   "network": "Visa",
+   "currency": "wyndham",
+   "annualFee": 95,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 4,
+    "grocery": 4,
+    "travel": 4
+   },
+   "brands": {
+    "wyndham": 6
+   },
+   "benefits": [
+    "Wyndham Platinum status (Diamond the first year)",
+    "15,000 bonus points each anniversary year",
+    "National Emerald Club Executive status",
+    "10% fewer points for free nights"
+   ],
+   "terms": [
+    "$0 annual fee the first year",
+    "The card page is inconsistent about the annual fee; $95 per its disclosures"
+   ],
+   "sourceURL": "https://www.wyndhamrewardscreditcard.com/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bilt_palladium",
+   "name": "Bilt Palladium",
+   "shortName": "Bilt Palladium",
+   "issuer": "Bilt",
+   "network": "Mastercard",
+   "currency": "bilt",
+   "annualFee": 495,
+   "fxFee": false,
+   "base": 2,
+   "bonus": {
+    "portal_hotels": 4,
+    "portal_flights": 3
+   },
+   "benefits": [
+    "$400 a year Bilt Travel hotel credit ($200 twice)",
+    "$200 Bilt Cash each year",
+    "Priority Pass lounge access",
+    "Trip cancellation and delay, baggage delay, price drop protection, cell phone protection",
+    "Rent and mortgage payments through Bilt carry no transaction fee"
+   ],
+   "terms": [
+    "Housing points depend on the earning mode you pick with Bilt. This app values the 4% Bilt Cash on spend using the Bilt section in Settings.",
+    "Restaurants can earn more through Bilt Dining"
+   ],
+   "sourceURL": "https://www.bilt.com/card",
+   "verified": "2026-11-29",
+   "housingUnlock": {
+    "extraPointsPerDollar": 1.333,
+    "note": "Counts the 4% Bilt Cash as 1.33 extra points per $1 on the mortgage.",
+    "acceleratorPointsPerDollar": 1,
+    "acceleratorNote": "Your Bilt Cash already covers 12 months of mortgage points, so this counts the Points Accelerator instead: 1 extra point per $1."
+   }
+  },
+  {
+   "id": "bilt_obsidian",
+   "name": "Bilt Obsidian",
+   "shortName": "Bilt Obsidian",
+   "issuer": "Bilt",
+   "network": "Mastercard",
+   "currency": "bilt",
+   "annualFee": 95,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 3,
+    "travel": 2,
+    "portal_hotels": 4,
+    "portal_flights": 3
+   },
+   "benefits": [
+    "$100 a year Bilt Travel hotel credit ($50 twice)",
+    "Trip cancellation and interruption, trip delay, lost luggage, extended warranty, cell phone protection",
+    "Rent and mortgage payments through Bilt carry no transaction fee"
+   ],
+   "terms": [
+    "3x is on your choice of dining or grocery (grocery up to $25,000 a year). Dining is assumed; change it under Edit rates.",
+    "Earns 4% Bilt Cash on everyday spend, which this app does not add to the value"
+   ],
+   "sourceURL": "https://www.bilt.com/card",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bilt_blue",
+   "name": "Bilt Blue",
+   "shortName": "Bilt Blue",
+   "issuer": "Bilt",
+   "network": "Mastercard",
+   "currency": "bilt",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "portal_hotels": 3,
+    "portal_flights": 2
+   },
+   "benefits": [
+    "Cell phone protection, rental car coverage, purchase assurance",
+    "Rent and mortgage payments through Bilt carry no transaction fee"
+   ],
+   "terms": [
+    "Earns 4% Bilt Cash on everyday spend, which this app does not add to the value"
+   ],
+   "sourceURL": "https://www.bilt.com/card",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "robinhood_gold",
+   "name": "Robinhood Gold Card",
+   "shortName": "Robinhood Gold",
+   "issuer": "Robinhood",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 3,
+   "bonus": {},
+   "benefits": [
+    "Trip interruption protection and Visa benefits",
+    "Virtual card numbers and family cardholders"
+   ],
+   "terms": [
+    "Requires a paid Robinhood Gold subscription",
+    "Cash back is redeemed through a Robinhood brokerage account",
+    "Foreign transaction fee is not stated on the card page; none assumed"
+   ],
+   "sourceURL": "https://robinhood.com/creditcard/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "apple_card",
+   "name": "Apple Card",
+   "shortName": "Apple Card",
+   "issuer": "Goldman Sachs",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 2,
+   "bonus": {},
+   "benefits": [
+    "No annual, late or foreign transaction fees",
+    "Daily Cash can go to a Savings account"
+   ],
+   "terms": [
+    "2% applies when you pay with Apple Pay. The physical card earns 1%; lower the base rate under Edit rates if you mostly swipe.",
+    "3% at Apple and select Apple Pay merchants (Uber, Uber Eats, Walgreens, Duane Reade, Exxon Mobil, Nike, Ace Hardware, Hertz, ChargePoint, Booking.com)"
+   ],
+   "sourceURL": "https://www.apple.com/apple-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "fidelity_rewards",
+   "name": "Fidelity Rewards Visa Signature",
+   "shortName": "Fidelity Visa",
+   "issuer": "Elan (Fidelity)",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 2,
+   "bonus": {},
+   "benefits": [
+    "Global Entry or TSA PreCheck credit up to $100 in points",
+    "Auto rental collision damage waiver"
+   ],
+   "terms": [
+    "2% value applies when points are deposited into an eligible Fidelity account"
+   ],
+   "sourceURL": "https://www.fidelity.com/spend-save/visa-signature-card",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "paypal_cashback",
+   "name": "PayPal Cashback Mastercard",
+   "shortName": "PayPal Cashback",
+   "issuer": "Synchrony",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 1.5,
+   "bonus": {
+    "online_shopping": 3
+   },
+   "benefits": [
+    "Mastercard ID theft protection"
+   ],
+   "terms": [
+    "3% applies only when you check out with PayPal",
+    "Foreign transaction fee is not stated on the card page; 3% assumed"
+   ],
+   "sourceURL": "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "venmo_card",
+   "name": "Venmo Credit Card",
+   "shortName": "Venmo Card",
+   "issuer": "Synchrony",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 3,
+    "entertainment": 3,
+    "streaming": 3
+   },
+   "benefits": [
+    "Cash back lands daily in your Venmo balance"
+   ],
+   "terms": [
+    "An extra 1% when you split the purchase and friends pay you back in the app within 30 days",
+    "Dining includes bars and liquor stores"
+   ],
+   "sourceURL": "https://venmo.com/about/creditcard/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "sofi_unlimited",
+   "name": "SoFi Unlimited 2% Credit Card",
+   "shortName": "SoFi Unlimited 2%",
+   "issuer": "SoFi",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 2,
+   "bonus": {},
+   "benefits": [],
+   "terms": [
+    "2% value applies when points are redeemed into SoFi accounts, loans or SoFi Travel",
+    "Annual fee and foreign transaction fee are not listed on the card page; none assumed"
+   ],
+   "sourceURL": "https://www.sofi.com/credit-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "sofi_everyday",
+   "name": "SoFi Everyday Cash Rewards",
+   "shortName": "SoFi Everyday Cash",
+   "issuer": "SoFi",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 3,
+    "grocery": 2
+   },
+   "benefits": [],
+   "terms": [
+    "Annual fee and foreign transaction fee are not listed on the card page; none assumed"
+   ],
+   "sourceURL": "https://www.sofi.com/credit-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "verizon_visa",
+   "name": "Verizon Visa Card",
+   "shortName": "Verizon Visa",
+   "issuer": "Synchrony",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "gas": 4,
+    "ev_charging": 4,
+    "grocery": 4,
+    "dining": 4
+   },
+   "benefits": [
+    "Up to $10 a month off each eligible line with Auto Pay"
+   ],
+   "terms": [
+    "Only for Verizon wireless or Fios account owners",
+    "Rewards are Verizon Dollars",
+    "Foreign transaction fee is not stated on the card page; none assumed"
+   ],
+   "sourceURL": "https://www.verizon.com/financial-services/verizon-visa-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "gemini_card",
+   "name": "Gemini Credit Card",
+   "shortName": "Gemini Card",
+   "issuer": "WebBank",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "gas": 4,
+    "ev_charging": 4,
+    "transit_rideshare": 4,
+    "dining": 3,
+    "grocery": 2
+   },
+   "benefits": [
+    "Rewards deposit instantly"
+   ],
+   "terms": [
+    "Rewards are paid in bitcoin or other crypto",
+    "4% covers $300 of spend each month"
+   ],
+   "sourceURL": "https://www.gemini.com/credit-card",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "atmos_ascent",
+   "name": "Atmos Rewards Ascent",
+   "shortName": "Atmos Ascent",
+   "issuer": "Bank of America",
+   "network": "Visa",
+   "currency": "alaska",
+   "annualFee": 95,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "gas": 2,
+    "ev_charging": 2,
+    "streaming": 2,
+    "transit_rideshare": 2
+   },
+   "brands": {
+    "alaska": 3
+   },
+   "benefits": [
+    "$99 companion fare each anniversary after $6,000 in spend",
+    "Free checked bag and preferred boarding for you and up to 6 guests",
+    "20% back on inflight purchases",
+    "$100 off Alaska Lounge+ membership",
+    "10% points bonus with an eligible Bank of America account"
+   ],
+   "terms": [
+    "3x applies to Alaska and Hawaiian Airlines purchases",
+    "Foreign transaction fee is not stated on the card page; none assumed"
+   ],
+   "sourceURL": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "atmos_summit",
+   "name": "Atmos Rewards Summit",
+   "shortName": "Atmos Summit",
+   "issuer": "Bank of America",
+   "network": "Visa",
+   "currency": "alaska",
+   "annualFee": 395,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 3
+   },
+   "brands": {
+    "alaska": 3
+   },
+   "benefits": [
+    "Global Companion Award",
+    "Alaska Lounge passes",
+    "Free checked bag and priority boarding"
+   ],
+   "terms": [
+    "Not checked against the issuer page today",
+    "3x also applies to foreign purchases"
+   ],
+   "sourceURL": "https://www.alaskaair.com/atmosrewards/content/credit-cards"
+  },
+  {
+   "id": "disney_premier",
+   "name": "Disney Premier Visa",
+   "shortName": "Disney Premier Visa",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 49,
+   "fxFee": true,
+   "base": 1,
+   "bonus": {
+    "gas": 2,
+    "grocery": 2,
+    "dining": 2
+   },
+   "benefits": [
+    "10% off select Disney Store and park merchandise and dining",
+    "DashPass and a monthly DoorDash promo"
+   ],
+   "terms": [
+    "Rewards are Disney Rewards Dollars",
+    "5% on purchases made directly at DisneyPlus.com, Hulu.com or ESPN streaming",
+    "Foreign transaction fee is not stated on the card page; 3% assumed"
+   ],
+   "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/disney/premier",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "att_points_plus",
+   "name": "AT&T Points Plus Card",
+   "shortName": "AT&T Points Plus",
+   "issuer": "Citi",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "gas": 3,
+    "ev_charging": 3,
+    "grocery": 2
+   },
+   "benefits": [
+    "$20 credit each billing cycle after $1,000 in purchases",
+    "Up to $10 a month off per AT&T line with AutoPay"
+   ],
+   "terms": [
+    "Rewards are ThankYou points, valued here as cash"
+   ],
+   "sourceURL": "https://www.att.com/deals/att-points-plus-citi/",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "choice_privileges",
+   "name": "Choice Privileges Mastercard",
+   "shortName": "Choice Privileges",
+   "issuer": "Wells Fargo",
+   "network": "Mastercard",
+   "currency": "choice",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "gas": 3,
+    "grocery": 3,
+    "home_improvement": 3
+   },
+   "brands": {
+    "choice": 5
+   },
+   "benefits": [
+    "Choice Gold Elite status",
+    "Cell phone protection (up to $800)"
+   ],
+   "terms": [
+    "3x also applies to phone plans"
+   ],
+   "sourceURL": "https://creditcards.wellsfargo.com/wells-fargo-choice-privileges-credit-cards",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "choice_privileges_select",
+   "name": "Choice Privileges Select Mastercard",
+   "shortName": "Choice Privileges Select",
+   "issuer": "Wells Fargo",
+   "network": "Mastercard",
+   "currency": "choice",
+   "annualFee": 95,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "gas": 5,
+    "grocery": 5,
+    "home_improvement": 5
+   },
+   "brands": {
+    "choice": 10
+   },
+   "benefits": [
+    "30,000 anniversary bonus points",
+    "Choice Platinum Elite status",
+    "Global Entry or TSA PreCheck credit up to $120 every 4 years",
+    "Cell phone protection (up to $800)"
+   ],
+   "terms": [
+    "5x also applies to phone plans"
+   ],
+   "sourceURL": "https://creditcards.wellsfargo.com/wells-fargo-choice-privileges-credit-cards",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "penfed_power_cash",
+   "name": "PenFed Power Cash Rewards",
+   "shortName": "PenFed Power Cash",
+   "issuer": "PenFed",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1.5,
+   "bonus": {},
+   "benefits": [],
+   "terms": [
+    "2% for Honors Advantage members (PenFed checking account or military). Raise the base rate under Edit rates if that applies.",
+    "Requires PenFed membership",
+    "Annual fee amount is blank on the card page; $0 from earlier research"
+   ],
+   "sourceURL": "https://www.penfed.org/credit-cards/power-cash-rewards-visa",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "penfed_pathfinder",
+   "name": "PenFed Pathfinder Rewards",
+   "shortName": "PenFed Pathfinder",
+   "issuer": "PenFed",
+   "network": "Visa",
+   "currency": "cash",
+   "annualFee": 95,
+   "fxFee": false,
+   "base": 1.5,
+   "bonus": {
+    "travel": 4,
+    "dining": 3
+   },
+   "benefits": [
+    "Priority Pass membership",
+    "Up to $100 a year for domestic airline fees",
+    "Global Entry or TSA PreCheck credit every 4 years",
+    "Trip delay coverage"
+   ],
+   "terms": [
+    "4x travel and 3x dining are the Honors Advantage rates; other members earn less",
+    "Annual fee is blank on the card page; $95, waived for Honors Advantage, from earlier research",
+    "Base rate is from earlier research"
+   ],
+   "sourceURL": "https://www.penfed.org/credit-cards/pathfinder-rewards",
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "discover_it_miles",
+   "name": "Discover it Miles",
+   "shortName": "Discover it Miles",
+   "issuer": "Discover",
+   "network": "Discover",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1.5,
+   "bonus": {},
+   "benefits": [
+    "Miles earned in the first year are matched"
+   ],
+   "terms": [
+    "Not checked against the issuer page today",
+    "Discover is not accepted everywhere abroad"
+   ],
+   "sourceURL": "https://www.discover.com/credit-cards/"
+  },
+  {
+   "id": "target_circle_card",
+   "name": "Target Circle Card",
+   "shortName": "Target Circle Card",
+   "issuer": "TD Bank",
+   "network": "Target",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 0,
+   "bonus": {},
+   "brands": {
+    "target": 5
+   },
+   "benefits": [
+    "5% off at Target and Target.com",
+    "Free shipping on most Target.com orders and extended returns"
+   ],
+   "terms": [
+    "Not checked against the issuer page today",
+    "Works only at Target"
+   ],
+   "sourceURL": "https://www.target.com/circlecard",
+   "onlyAt": [
+    "target"
+   ]
+  },
+  {
+   "id": "sams_club_mastercard",
+   "name": "Sam's Club Mastercard",
+   "shortName": "Sam's Club Mastercard",
+   "issuer": "Synchrony",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "gas": 5,
+    "ev_charging": 5,
+    "dining": 3
+   },
+   "brands": {
+    "sams_club": 1
+   },
+   "benefits": [],
+   "terms": [
+    "Not checked against the issuer page today",
+    "5% on gas covers the first $6,000 a year",
+    "Plus members earn up to 5% at Sam's Club; raise it under Edit rates",
+    "Rewards are Sam's Cash"
+   ],
+   "sourceURL": "https://www.samsclub.com/content/credit"
+  },
+  {
+   "id": "sapphire_reserve_business",
+   "name": "Chase Sapphire Reserve for Business",
+   "shortName": "Sapphire Reserve Business",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "chase_ur",
+   "annualFee": 795,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "portal_hotels": 8,
+    "portal_flights": 8,
+    "flights_direct": 4,
+    "hotels_direct": 4
+   },
+   "benefits": [
+    "$300 travel credit each year",
+    "Up to $500 a year for prepaid stays with The Edit",
+    "$200 a year Google Workspace and $400 ZipRecruiter credits",
+    "Chase Sapphire Lounges and Priority Pass with two guests",
+    "IHG Platinum Elite status through 2027",
+    "Global Entry or TSA PreCheck credit every 4 years"
+   ],
+   "terms": [
+    "3x on social media and search advertising, up to $1 million a year"
+   ],
+   "sourceURL": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "southwest_performance_business",
+   "name": "Southwest Performance Business",
+   "shortName": "Southwest Performance Business",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "southwest",
+   "annualFee": 299,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "gas": 2,
+    "dining": 2,
+    "hotels_direct": 2,
+    "transit_rideshare": 2
+   },
+   "brands": {
+    "southwest": 4
+   },
+   "benefits": [
+    "9,000 anniversary points each year",
+    "Preferred seat at booking and extra legroom upgrades",
+    "First checked bag free for you and up to 8 companions",
+    "Global Entry or TSA PreCheck credit every 4 years"
+   ],
+   "terms": [],
+   "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "hyatt_business",
+   "name": "World of Hyatt Business",
+   "shortName": "World of Hyatt Business",
+   "issuer": "Chase",
+   "network": "Visa",
+   "currency": "hyatt",
+   "annualFee": 199,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {},
+   "brands": {
+    "hyatt": 4
+   },
+   "benefits": [
+    "Up to $100 a year in Hyatt credits ($50 twice)",
+    "Discoverist status",
+    "5 tier-qualifying nights per $10,000 spent",
+    "10% of redeemed points back after $50,000 in yearly spend"
+   ],
+   "terms": [
+    "2x on your top 3 of 8 categories each quarter and on gyms. Set them under Edit rates."
+   ],
+   "sourceURL": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "ihg_premier_business",
+   "name": "IHG One Rewards Premier Business",
+   "shortName": "IHG Premier Business",
+   "issuer": "Chase",
+   "network": "Mastercard",
+   "currency": "ihg",
+   "annualFee": 200,
+   "fxFee": false,
+   "base": 3,
+   "bonus": {
+    "flights_direct": 5,
+    "car_rental": 5,
+    "dining": 5,
+    "gas": 5
+   },
+   "brands": {
+    "ihg": 10
+   },
+   "benefits": [
+    "Platinum Elite status",
+    "$100 airline credit each year on $250+ of airline spend (through 2027)",
+    "$25 IHG food and beverage credit each quarter",
+    "Global Entry or TSA PreCheck credit every 4 years",
+    "Free night after $60,000 in yearly spend"
+   ],
+   "terms": [
+    "5x also applies to social media and search ads",
+    "Other travel and office supply stores earn 5x only through Dec 31, 2026"
+   ],
+   "sourceURL": "https://creditcards.chase.com/business-credit-cards/IHG/business-premier",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "delta_gold_business",
+   "name": "Delta SkyMiles Gold Business",
+   "shortName": "Delta SkyMiles Gold Business",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "delta",
+   "annualFee": 150,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "dining": 2
+   },
+   "brands": {
+    "delta": 2
+   },
+   "benefits": [
+    "First checked bag free",
+    "$200 Delta Flight Credit after $10,000 in yearly spend",
+    "Up to $150 a year Delta Stays credit",
+    "15% off award travel"
+   ],
+   "terms": [
+    "$0 annual fee the first year",
+    "2x also on U.S. shipping and select U.S. advertising, up to $50,000 a year each"
+   ],
+   "sourceURL": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold/",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "delta_platinum_business",
+   "name": "Delta SkyMiles Platinum Business",
+   "shortName": "Delta SkyMiles Platinum Business",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "delta",
+   "annualFee": 350,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "hotels_direct": 3,
+    "transit_rideshare": 1.5
+   },
+   "brands": {
+    "delta": 3
+   },
+   "benefits": [
+    "Companion Certificate each year after renewal",
+    "$2,500 MQD Headstart and 1 MQD per $20 spent",
+    "Up to $200 a year Delta Stays credit",
+    "Up to $120 a year Resy and $120 rideshare credits",
+    "Global Entry or TSA PreCheck credit"
+   ],
+   "terms": [
+    "1.5x on transit, U.S. shipping and single purchases of $5,000+, up to $100,000 a year combined"
+   ],
+   "sourceURL": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-platinum/",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "delta_reserve_business",
+   "name": "Delta SkyMiles Reserve Business",
+   "shortName": "Delta SkyMiles Reserve Business",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "delta",
+   "annualFee": 650,
+   "fxFee": false,
+   "base": 1,
+   "bonus": {
+    "transit_rideshare": 1.5
+   },
+   "brands": {
+    "delta": 3
+   },
+   "benefits": [
+    "15 Delta Sky Club visits a year (unlimited after $75,000 in spend)",
+    "Centurion Lounge access when flying Delta",
+    "Companion Certificate each year",
+    "Up to $250 a year Delta Stays, $240 Resy and $120 rideshare credits"
+   ],
+   "terms": [
+    "1.5x on transit, U.S. shipping and U.S. office supply stores",
+    "Everything earns 1.5x after $150,000 in yearly spend"
+   ],
+   "sourceURL": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve/",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "bonvoy_business",
+   "name": "Marriott Bonvoy Business",
+   "shortName": "Bonvoy Business",
+   "issuer": "American Express",
+   "network": "Amex",
+   "currency": "marriott",
+   "annualFee": 125,
+   "fxFee": false,
+   "base": 2,
+   "bonus": {
+    "marriott_hotels": 6,
+    "dining": 4,
+    "gas": 4
+   },
+   "benefits": [
+    "Free Night Award each year after renewal (up to 35,000 points)",
+    "Gold Elite status and 15 Elite Night Credits",
+    "7% Marriott room discount on direct bookings",
+    "Second Free Night Award after $60,000 in yearly spend"
+   ],
+   "terms": [
+    "4x at gas stations, wireless and shipping is U.S. only",
+    "Annual fee is blank on the card page; $125 from earlier research"
+   ],
+   "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
+   "verified": "2026-11-29",
+   "business": true,
+   "usOnly": [
+    "gas"
+   ]
+  },
+  {
+   "id": "spark_cash_plus",
+   "name": "Capital One Spark Cash Plus",
+   "shortName": "Spark Cash Plus",
+   "issuer": "Capital One",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 150,
+   "fxFee": false,
+   "base": 2,
+   "bonus": {
+    "portal_hotels": 5
+   },
+   "benefits": [
+    "Annual fee refunded in years you spend $150,000",
+    "Free employee cards",
+    "Extended warranty, roadside assistance"
+   ],
+   "terms": [
+    "Charge card that must be paid in full"
+   ],
+   "sourceURL": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "venture_x_business",
+   "name": "Capital One Venture X Business",
+   "shortName": "Venture X Business",
+   "issuer": "Capital One",
+   "network": "Mastercard",
+   "currency": "capital_one",
+   "annualFee": 395,
+   "fxFee": false,
+   "base": 2,
+   "bonus": {
+    "portal_hotels": 10,
+    "portal_flights": 5
+   },
+   "benefits": [
+    "$300 a year Capital One Business Travel credit",
+    "Capital One Lounges and Priority Pass (enrollment)",
+    "Global Entry or TSA PreCheck credit up to $120 every 4 years",
+    "$100 experience credit on Premier Collection stays"
+   ],
+   "terms": [
+    "Charge card that must be paid in full"
+   ],
+   "sourceURL": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "bofa_business_unlimited_cash",
+   "name": "BofA Business Advantage Unlimited Cash",
+   "shortName": "BofA Business Unlimited Cash",
+   "issuer": "Bank of America",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 1.5,
+   "bonus": {},
+   "benefits": [
+    "Preferred Rewards for Business raises the rate to as much as 2.62%"
+   ],
+   "terms": [
+    "Foreign transaction fee is not mentioned on the card page; 3% assumed"
+   ],
+   "sourceURL": "https://www.bankofamerica.com/smallbusiness/credit-cards/products/unlimited-cash-rewards-business-credit-card",
+   "verified": "2026-11-29",
+   "business": true
+  },
+  {
+   "id": "usb_triple_cash",
+   "name": "U.S. Bank Business Triple Cash",
+   "shortName": "Business Triple Cash",
+   "issuer": "U.S. Bank",
+   "network": "Mastercard",
+   "currency": "cash",
+   "annualFee": 0,
+   "fxFee": true,
+   "base": 1,
+   "bonus": {
+    "gas": 3,
+    "ev_charging": 3,
+    "dining": 3
+   },
+   "benefits": [
+    "$100 a year credit for recurring software subscriptions",
+    "5% on prepaid hotels and car rentals in the Travel Center"
+   ],
+   "terms": [
+    "3% also at office supply stores and cell phone providers",
+    "Gas bonus applies to transactions of $200 or less",
+    "Foreign transaction fee is not mentioned on the card page; 3% assumed"
+   ],
+   "sourceURL": "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html",
+   "verified": "2026-11-29",
+   "business": true
+  }
+ ]
+}
