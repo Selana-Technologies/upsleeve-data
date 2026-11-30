@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29",
+ "version": "2026-11-30",
  "valuationSource": "TPG monthly valuations, November 2026",
  "currencies": {
   "bilt": {
@@ -308,14 +308,16 @@
     "transit_rideshare": 2
    },
    "benefits": [
-    "No annual card fee with an eligible Prime membership",
+    "No annual fee",
+    "No foreign transaction fees",
     "Purchase protection, extended warranty, auto rental collision, baggage delay and lost luggage coverage"
    ],
    "terms": [
-    "5% at Amazon, Amazon Fresh and Whole Foods requires an eligible Prime membership",
-    "Not checked against the issuer page today (Amazon blocks automated access)"
+    "5% at Amazon, Whole Foods and Chase Travel requires an eligible Prime membership; without one it is 3%",
+    "5% also covers Amazon Fresh orders and Amazon gift cards"
    ],
-   "sourceURL": "https://www.amazon.com/dp/BT00LN946S"
+   "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+   "verified": "2026-11-30"
   },
   {
    "id": "united_gateway",
@@ -335,13 +337,15 @@
     "united": 2
    },
    "benefits": [
+    "No annual fee and no foreign transaction fees",
+    "2 free checked bags after $10,000 in calendar-year spend",
     "25% back on United inflight purchases"
    ],
    "terms": [
-    "Not checked against the issuer page today",
-    "United changed how cardmembers earn flight miles in 2026; confirm the United rate"
+    "The card page lists 8x total on United flights, which includes MileagePlus member miles; this catalog counts the card's own 2x"
    ],
-   "sourceURL": "https://www.theexplorercard.com/rewards-cards/gateway-card"
+   "sourceURL": "https://www.theexplorercard.com/rewards-cards/gateway-card",
+   "verified": "2026-11-30"
   },
   {
    "id": "united_explorer",
@@ -393,19 +397,21 @@
     "streaming": 2
    },
    "brands": {
-    "united": 3
+    "united": 4
    },
    "benefits": [
-    "Free first and second checked bags",
-    "$200 United travel credit each year",
-    "Award flight discounts",
-    "Priority boarding"
+    "Free first and second checked bags for you and one companion",
+    "$200 United travel credit",
+    "Up to 20,000 miles in award flight discounts each year",
+    "Up to $150 at Renowned Hotels and Resorts, $100 rideshare, $180 Instacart, $80 Avis or Budget",
+    "5x at Renowned Hotels and Resorts for United Cardmembers"
    ],
    "terms": [
-    "Not checked against the issuer page today",
-    "United changed how cardmembers earn flight miles in 2026; confirm the United rate"
+    "The card page lists 10x total on United flights, which includes MileagePlus member miles; this catalog counts the card's own 4x",
+    "Pay the annual fee with 25,000 miles through Pay Yourself Back"
    ],
-   "sourceURL": "https://www.theexplorercard.com/rewards-cards/quest-card"
+   "sourceURL": "https://www.theexplorercard.com/rewards-cards/quest-card",
+   "verified": "2026-11-30"
   },
   {
    "id": "united_club",
@@ -422,18 +428,21 @@
     "travel": 2
    },
    "brands": {
-    "united": 4
+    "united": 5
    },
    "benefits": [
     "United Club membership",
-    "Free first and second checked bags",
-    "Premier Access check-in, security and boarding"
+    "Free first and second checked bags for you and one companion",
+    "Premier Access check-in, security and boarding",
+    "Up to $200 at Renowned Hotels and Resorts, $150 rideshare, $240 Instacart",
+    "5x at Renowned Hotels and Resorts for United Cardmembers"
    ],
    "terms": [
-    "Not checked against the issuer page today",
-    "United changed how cardmembers earn flight miles in 2026; confirm the United rate"
+    "The card page lists 11x total on United flights, which includes MileagePlus member miles; this catalog counts the card's own 5x",
+    "Pay the annual fee with 50,000 miles through Pay Yourself Back"
    ],
-   "sourceURL": "https://www.theexplorercard.com/rewards-cards/club-card"
+   "sourceURL": "https://www.theexplorercard.com/rewards-cards/club-card",
+   "verified": "2026-11-30"
   },
   {
    "id": "southwest_plus",
@@ -973,7 +982,8 @@
     "Trip delay insurance, car rental coverage, purchase protection"
    ],
    "terms": [
-    "Not checked against the issuer page today"
+    "No longer listed among Amex personal cards on 2026-11-30, so it may be closed to new applicants",
+    "Rates and fee not checked against the issuer page"
    ],
    "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/green/"
   },
@@ -1415,15 +1425,19 @@
     "portal_hotels": 5
    },
    "benefits": [
-    "Centurion Lounges, Delta Sky Club visits and Priority Pass",
-    "Statement credits for Dell, Indeed, Adobe, wireless and airline fees",
-    "Marriott Gold and Hilton Gold status"
+    "Centurion Lounges, Delta Sky Club visits and Priority Pass (Global Lounge Collection)",
+    "Up to $200 airline fee credit",
+    "Up to $1,150 Dell Technologies credit, $250 Adobe, $360 Indeed, $120 wireless, $200 Hilton",
+    "Up to $500 a year toward event space or a dining club membership",
+    "No foreign transaction fees"
    ],
    "terms": [
-    "Not checked against the issuer page today",
-    "Higher rate on single purchases of $5,000 or more and select business categories"
+    "2x on key business categories and on single purchases of $5,000 or more, on up to $2 million a year. Raise those under Edit rates if they fit your spend.",
+    "5x applies to flights and prepaid hotels booked on AmexTravel.com",
+    "Annual fee is not shown on the card page; $895 from earlier research"
    ],
    "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+   "verified": "2026-11-30",
    "business": true
   },
   {
@@ -1744,7 +1758,7 @@
    "terms": [
     "Closed to new applicants since May 28, 2026",
     "5% on your top eligible category each billing cycle, up to $500 of spend. Set that category under Edit rates.",
-    "Rates are from earlier research; the card page no longer lists them"
+    "Rates are from earlier research; the card page no longer lists them (checked 2026-11-30)"
    ],
    "sourceURL": "https://www.citi.com/credit-cards/citi-custom-cash-credit-card"
   },
@@ -2698,15 +2712,15 @@
     "alaska": 3
    },
    "benefits": [
-    "Global Companion Award",
-    "Alaska Lounge passes",
-    "Free checked bag and priority boarding"
+    "25,000-point Global Companion Award each year",
+    "8 Alaska Lounge passes each year",
+    "10,000 status points each card anniversary plus 1 status point per $2 spent"
    ],
    "terms": [
-    "Not checked against the issuer page today",
-    "3x also applies to foreign purchases"
+    "3x also applies to Hawaiian Airlines purchases and to purchases in foreign currencies"
    ],
-   "sourceURL": "https://www.alaskaair.com/atmosrewards/content/credit-cards"
+   "sourceURL": "https://www.atmosrewards.com/content/credit-cards/visa-summit",
+   "verified": "2026-11-30"
   },
   {
    "id": "disney_premier",
@@ -2878,13 +2892,16 @@
    "base": 1.5,
    "bonus": {},
    "benefits": [
-    "Miles earned in the first year are matched"
+    "All miles earned in the first year are matched, with no cap",
+    "No annual fee"
    ],
    "terms": [
-    "Not checked against the issuer page today",
+    "Miles redeem for travel statement credits or cash",
+    "Foreign transaction fee is not stated on the card page; none assumed",
     "Discover is not accepted everywhere abroad"
    ],
-   "sourceURL": "https://www.discover.com/credit-cards/"
+   "sourceURL": "https://www.discover.com/credit-cards/travel/",
+   "verified": "2026-11-30"
   },
   {
    "id": "target_circle_card",
@@ -2901,14 +2918,17 @@
     "target": 5
    },
    "benefits": [
-    "5% off at Target and Target.com",
-    "Free shipping on most Target.com orders and extended returns"
+    "5% off at Target and Target.com, taken at checkout",
+    "50% off a Target Circle 360 membership (Target Mastercard only)"
    ],
    "terms": [
-    "Not checked against the issuer page today",
-    "Works only at Target"
+    "The store card works only at Target",
+    "The Target Mastercard version also earns 1% to 2% elsewhere toward Target gift cards; this catalog counts only the Target discount",
+    "Excludes gift cards, prepaid cards and sports betting cards",
+    "Annual fee is not stated on the card page; none assumed"
    ],
    "sourceURL": "https://www.target.com/circlecard",
+   "verified": "2026-11-30",
    "onlyAt": [
     "target"
    ]
@@ -2931,14 +2951,18 @@
    "brands": {
     "sams_club": 1
    },
-   "benefits": [],
-   "terms": [
-    "Not checked against the issuer page today",
-    "5% on gas covers the first $6,000 a year",
-    "Plus members earn up to 5% at Sam's Club; raise it under Edit rates",
-    "Rewards are Sam's Cash"
+   "benefits": [
+    "Doubles as your Sam's Club membership card",
+    "No annual fee"
    ],
-   "sourceURL": "https://www.samsclub.com/content/credit"
+   "terms": [
+    "5% on gas and EV charging covers the first $6,000 a year, then 1%",
+    "Sam's Club Plus members earn 3% at Sam's Club; Club members earn 1%. Raise it under Edit rates if you have Plus",
+    "Rewards are Sam's Cash",
+    "Foreign transaction fee is not stated on the card page; none assumed"
+   ],
+   "sourceURL": "https://www.samsclub.com/credit",
+   "verified": "2026-11-30"
   },
   {
    "id": "sapphire_reserve_business",
